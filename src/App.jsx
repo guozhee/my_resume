@@ -150,11 +150,11 @@ const App = () => {
           className="max-w-6xl"
         >
           <span className="inline-block px-3 py-1 bg-zinc-100 text-[10px] font-bold tracking-[0.2em] uppercase mb-8 rounded-full text-zinc-600">
-            Senior Post-Production Specialist & Content Strategist
+            Computational Storyteller & Visual Strategist
           </span>
           <h1 className="text-6xl md:text-8xl font-black leading-tight tracking-tighter mb-10">
-            逻辑支撑<span className="text-zinc-200">创意</span> <br /> 
-            视觉驱动<span className="underline decoration-1 underline-offset-[12px]">价值</span>
+            用工程师的思维，<br />
+            做<span className="underline decoration-1 underline-offset-[12px] text-zinc-900" >打动人</span>的视觉。
           </h1>
           <p className="text-xl md:text-2xl text-zinc-400 max-w-3xl leading-relaxed mb-12">
             基于计算机科学的严谨逻辑，结合 10 年影视制作沉淀。深耕汽车与数码赛道，擅长以高水准的视觉语言转化为品牌的可视化增长。
